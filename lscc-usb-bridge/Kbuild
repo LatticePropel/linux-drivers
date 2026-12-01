@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-2.0
+#
+# Out-of-tree build description for the Lattice USB I/O bridge drivers.
+# Each module is built from one source file in drivers/; the shared header
+# lives in include/linux/mfd/ so the in-kernel style include path
+# <linux/mfd/lscc-mfd.h> resolves without changes to the sources.
+
+ccflags-y += -I$(src)/include
+
+obj-m := lscc-mfd.o i2c-lscc.o gpio-lscc.o lscc-uart.o
+
+lscc-mfd-y  := drivers/lscc-mfd.o
+i2c-lscc-y  := drivers/i2c-lscc.o
+gpio-lscc-y := drivers/gpio-lscc.o
+lscc-uart-y := drivers/lscc-uart.o

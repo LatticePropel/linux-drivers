@@ -1,0 +1,24 @@
+# Kernel module build output
+*.o
+*.ko
+*.ko.*
+*.mod
+*.mod.c
+*.mod.o
+*.a
+*.cmd
+.*.cmd
+.*.d
+*.symvers
+modules.order
+Module.symvers
+.tmp_versions/
+.cache.mk
+
+# Editors / OS
+*~
+*.swp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
